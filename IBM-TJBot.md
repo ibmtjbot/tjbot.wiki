@@ -8,5 +8,3 @@ And the best part? The TJBot project is open source, which means that anyone can
 
 So if you're looking to build your very own TJBot, learn about AI and robotics, or connect with a vibrant community of like-minded individuals, the TJBot project is the place for you. So come on in, explore and let's make some amazing TJBots together!
 
-**Note: The Wiki is still being updated and we would love to hear your feedback**
-
