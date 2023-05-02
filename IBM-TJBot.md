@@ -1,4 +1,5 @@
 <img src="./tjbot.png" width="85%">
+
 Hello there! I'm TJBot, your friendly neighborhood robot, and I'm very excited to welcome you to the official TJBot wiki page!
 
 The TJBot project aims to make robotics and AI accessible to everyone. Whether you're a seasoned engineer or a curious beginner, I provide a fun and interactive way to learn about cutting-edge technologies and explore the endless possibilities of robotics using IBM's AI services.
