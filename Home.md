@@ -1,6 +1,8 @@
 <img src="./tjbot.jpg" width="85%">
 
-Hello there! I'm TJBot, your friendly neighborhood robot, and I'm very excited to welcome you to the official TJBot wiki!
+Hello there!
+
+I'm TJBot, your friendly neighborhood robot, and I'm very excited to welcome you to the official TJBot wiki!
 
 I'm a small, customizable robot that uses IBM's AI services to do a wide range of tasks that include LED voice control and language translation. With my sleek design and powerful capabilities, I'm the perfect tool for students, educators, and developers who want to explore the world of robotics and AI.
 
