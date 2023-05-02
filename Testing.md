@@ -1,2 +1,2 @@
-#Testing your TJBot's hardware
+# Testing your TJBot's hardware
 As TJBot has a number of hardware components that may or may not be hooked up correctly, we provide an additional set of hardware tests. These tests are contained in the tests directory and may be run via npm run-script. See the [instructions for running the hardware tests](https://github.com/ibmtjbot/tjbot/blob/main/tests/README.md) for more detail.
