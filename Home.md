@@ -1,4 +1,4 @@
-<img src="./tjbot.png" width="85%">
+<img src="./tjbot.jpg" width="85%">
 
 Hello there! I'm TJBot, your friendly neighborhood robot, and I'm very excited to welcome you to the official TJBot wiki page!
 
