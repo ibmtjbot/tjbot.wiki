@@ -1,4 +1,4 @@
-<img src="./tjbot.jpg" width="85%">
+<img src="./images/tjbot.jpg" width="85%">
 
 Hello there!
 
