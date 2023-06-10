@@ -1,25 +1,34 @@
-You can make your own TJBot in a number of ways.
+## 3D Print and Laser Cut
+You can make your own TJBot 3D print or laser cut by downloading the design files and printing them yourself. You can also purchase a 3D print or laser cut cardboard from a third party.
 
-- **3d Print or Laser Cut**. If you have access to a 3D printer or laser cutter, you can print/cut TJBot yourself. Begin by downloading the [design files](https://ibmtjbot.github.io/#gettj) and firing up your printer/cutter.
-- **TJBot Full Kit**. You can order a full TJBot kit with the laser cut cardboard and all the electronics from [Sparkfun](https://www.sparkfun.com/products/14123), [Adafruit](https://www.adafruit.com/product/3462), or [Robotkingdom](http://shop.robotkingdom.com.tw/raspberry-pi/tjbot01.html).
-- **TJBot Cardboard Kit**. You can purchase the TJBot laser cut cardboard from [Texas Laser Creations](http://texlaser.com).
+**3D Print**
+- Download the [TJBot 3D design file](images/TJBot3DPrintFiles.zip)
+- Purchase from third party like [Shapeways](https://www.shapeways.com/upload-3d-print-files-models)
 
-**We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!**
+**Laser Cut**
+- Download the [TJBot laser cut design file](images/TJBotLaserCutLines.zip)
+- Purchase a laser cut carboard print from a third party like [Texas Laser Creations](http://texlaser.com).
+
+> 💡 The current designs are only for the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
 
 ## Electronics
 There are a number of components you can add to TJBot to bring him to life. Not all of these are required for all recipes.
 
+> 💡 TJBot only works with Raspberry Pi and is optimized for the Raspberry Pi 3 models. We are work hard on optimizing TJBot for the newer Raspberry Pi models, check back soon!
+
 - [Raspberry Pi 3 + SD card preloaded with NOOBS](https://www.amazon.com/Vilros-Raspberry-Complete-Starter-Clear/dp/B01CUMNIV8/). **This is a required component to make TJBot work!** 🤖
 - LED. We recommend the [NeoPixel RGB LED (8mm)](https://www.adafruit.com/product/1734), although TJBot supports Common Anode LEDs as well. Note that if you are not using a NeoPixel LED, you may also need to add resistors between it and the Raspberry Pi. Neopixel LEDs do not require resistors.
-- [Female-to-female jumper wires](https://www.amazon.com/dp/B00KOL5BCC/). TJBot will only need 3 of these wires, so you’ll have extra.
-- [Female-to-male jumper wires](https://www.amazon.com/dp/B00PBZMN7C/). TJBot will only need 3 of these wires, so you’ll have extra.
-- [USB Microphone](https://www.amazon.com/gp/product/B00IR8R7WQ/). Other brands of USB microphones should also work.
-- Mini Speaker. We recommend any small speaker with the ability to connect to a 3.5mm audio jack. We've had much success with the [Anker Mini Bluetooth Speaker](https://www.anker.com/uk/products/variant/pocket-bluetooth-speaker/A7910011), although this product has been discontinued as of 2018. For the best audio experience, we recommend using a [USB Audio Adapter](https://www.adafruit.com/product/1475) to avoid audio interference with the LED and to avoid difficulties in making Bluetooth speakers work reliably.
-- [Servo Motor](https://www.amazon.com/RioRand-micro-Helicopter-Airplane-Controls/dp/B00JJZXRR0/). Note that the red (middle) wire is 5v, the brown wire is ground, and the orange wire is data.
+- [Female-to-male and Female-to-female jumper wires](https://www.amazon.com/dp/B0BTT31CBC/ref=syn_sd_onsite_desktop_0?ie=UTF8&pd_rd_plhdr=t&th=1). TJBot will only need 3 of each of these tyupe of wires, so you’ll have extra.
+- [USB Microphone](https://www.amazon.com/Wendry-Portable-Microphone-Recording-Computer/dp/B07SVYVZ1H). Other brands of USB microphones should also work.
+- Mini Speaker. We recommend any small speaker with the ability to connect to a 3.5mm audio jack. You can also use a [Mini Bluetooth Speaker](https://www.amazon.com/LEICEX-Bluetooth-Portable-Wireless-Speakers/dp/B0BPNYY61M), with dimensions <= 1 and 3/4 inch cube to fit in the TJBot. 
+> 💡 For the best audio experience, we recommend using a [USB Audio Adapter](https://www.adafruit.com/product/1475) to avoid audio interference with the LED and to avoid difficulties in making Bluetooth speakers work reliably.
+- [Servo Motor](https://www.amazon.com/Diitao-Geared-Helicopter-Airplane-Controls/dp/B0B885YW36). Note that the red (middle) wire is 5v, the brown wire is ground, and the orange wire is data.
 - [Raspberry Pi Camera](https://www.amazon.com/dp/B01ER2SKFS/). Either the 5MP or 8MP camera will work.
 
 ## Assembly
-Once you have obtained your TJBot, please refer to [the assembly instructions](http://www.instructables.com/id/Build-TJ-Bot-Out-of-Cardboard/) to put it all together.
+Once you have obtained your TJBot card board cutout, please refer to the following assembly instructions to put it all together.
+- [Cardboard Cutout](http://www.instructables.com/id/Build-TJ-Bot-Out-of-Cardboard/)
+- [3D Print](https://www.instructables.com/Build-a-3D-Printed-TJBot/)
 
 For reference, here is the wiring diagram to hook up a Neopixel LED and servo to your Raspberry Pi.
 
