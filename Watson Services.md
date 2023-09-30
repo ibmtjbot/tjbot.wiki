@@ -1,8 +1,8 @@
 ---
-title: Watson Services in IBM Cloud
+# Watson Services in IBM Cloud
 ---
 
-# Sign up for IBM Cloud Account
+## Sign up for IBM Cloud Account
 
 Go to cloud.ibm.com/registration
 
@@ -40,8 +40,9 @@ click Skip this step to continue.
 generated" src="images/WSImages/media/image1.png" width="624"
 height="240" />
 
-You will be taken to the IBM Cloud Dashboard. We will add services from
-here.
+You will be taken to the IBM Cloud Dashboard. 
+
+## Natural Language Understanding, Text to Speech & Speech to Text Services
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image2.png" width="624"
@@ -65,55 +66,45 @@ Hit enter to see all the Watson services.
 generated" src="images/WSImages/media/image5.png" width="624"
 height="650" />
 
-We will be using Watson Assistant, Speech to Text, Text to Speech, and
-Natural Language Understanding the first couple of weeks.
+We will be using Watson Assistant, Speech to Text, Text to Speech, and Natural Language Understanding the first couple of weeks.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image6.png" width="624"
 height="650" />
 
-Natural Language Understanding is what we will use first. Click on
-Natural Language Understanding.
+Natural Language Understanding is what we will use first. Click on Natural Language Understanding.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image7.png" width="624"
 height="345" />
 
-You need to pick which type of Pricing Plan you want. If you select Lite
-and you don't use your TJBot for more than 30 days, your service will be
-deleted. If you select Standard, you will be charged (after you've
-exceeded your promo credit). Select the type of account you would like
+You need to pick which type of Pricing Plan you want. If you select Lite and you don't use your TJBot for more than 30 days, your service will be deleted. If you select Standard, you will be charged (after you've exceeded your promo credit). Select the type of account you would like
 to have, read and accept the license agreements, and click Create.
 
-You will be taken to screen for the Tone Analyzer service you just
-created.
+You will be taken to screen for the Tone Analyzer service you just created.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image8.png" width="624"
 height="273" />
 
-Click on Service credentials on the left side to get the credentials we
-need for TJBot configuration.
+Click on Service credentials on the left side to get the credentials we need for TJBot configuration.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image9.png" width="624"
 height="138" />
 
-Expand the credentials by clicking on the v before Auto-generated
-service credentials.
+Expand the credentials by clicking on the v before Auto-generated service credentials.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image10.png" width="624" height="196" />
 
 Copy this to a text file to use later.
 
-In the top of the screen click on Catalog to go back to the Catalog of
-services.
+In the top of the screen click on Catalog to go back to the Catalog of services.
 
 <img alt="Graphical user interface, application Description automatically generated" src="images/WSImages/media/image11.png" width="624" height="91" />
 
-On the left hand side enter watson in the search bar and hit enter to
-see the catalog of Watson services.
+On the left hand side enter watson in the search bar and hit enter to see the catalog of Watson services.
 
 <img alt="Graphical user interface, application Description automatically generated" src="images/WSImages/media/image4.png" width="624" height="350" />
 
@@ -162,6 +153,8 @@ Click on the v before Auto-generated service credentials to view the credentials
 Copy the credentials to a text file.
 
 <img alt="Graphical user interface, application Description automatically generated" src="images/WSImages/media/image20.png" width="624" height="150" />
+
+## Watson Assistant
 
 In the top of the screen click on Catalog to go back to the Catalog of services.
 
