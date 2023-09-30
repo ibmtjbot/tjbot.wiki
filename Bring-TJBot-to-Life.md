@@ -1,4 +1,3 @@
-# Bring TJBot to Life
 ## 1. Run TJBot Bootstrap Script
 Prepare your Raspberry Pi for becoming a TJBot \[[instructions](https://github.com/ibmtjbot/tjbot/tree/main/bootstrap)\]
 

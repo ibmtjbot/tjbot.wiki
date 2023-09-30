@@ -1,7 +1,3 @@
----
-# Watson Services in IBM Cloud
----
-
 ## Sign up for IBM Cloud Account
 
 Go to cloud.ibm.com/registration

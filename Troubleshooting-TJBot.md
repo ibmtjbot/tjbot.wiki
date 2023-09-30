@@ -1,4 +1,3 @@
-# Troubleshooting TJBot
 Having difficulties making a TJBot recipe work? Please see these frequently asked questions.
 
 ## Testing your TJBot's hardware

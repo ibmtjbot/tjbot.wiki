@@ -1,4 +1,4 @@
-- [[Home]]
+## [[Home]]
 - [[About TJBot]]
 
 ## Getting Started
@@ -12,5 +12,5 @@
 
 ## Operations
 - [[TJBot Hardware Tests]]
-- [[Troubleshooting]]
-- [[Contribue]]
+- [[Troubleshooting TJBot]]
+- [[Contribute]]
