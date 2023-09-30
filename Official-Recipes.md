@@ -1,5 +1,5 @@
 
-# Recipes
+# Official Recipes
 Recipes are step by step instructions to help you connect your TJBot to IBM Watson and AI services.
 
 The recipes are designed to be run on a Raspberry Pi. You can either run one of our sample recipes below, or create your own recipe that brings your ideas to life using AI!
