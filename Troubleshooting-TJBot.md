@@ -42,13 +42,27 @@ After TJBot finishes rebooting, confirm no "snd" modules are running.
     $ lsmod
 
 ### LED doesn't work on Raspberry Pi 4
-There is a known issue in the `rpi-ws281x-native` library on Raspberry Pi 4 that prevents the LED from shining. There is a software workaround which involves checking out code from a special branch. As of this writing, this branch has not been merged into the main `rpi-ws281x-native` library. Within the `tjbot/recipes/speech_to_text` directory, run the following commands:
+There is a known issue in the `rpi-ws281x-native` library on Raspberry Pi 4 that prevents the LED from shining and you may see the following error:
+
+error initializing - 3 Hardware revision is not supported
+Verbose: shining my LED to RGB color 0xFF0000
+Segmentation Fault
+
+There is a software workaround which involves checking out code from a special branch. As of this writing, this branch has not been merged into the main `rpi-ws281x-native` library. Within the `tjbot/recipes/speech_to_text` directory, run the following commands:
 
     $ npm install rpi-ws281x-native@latest
     $ git clone --single-branch --branch raspi4support https://github.com/jimbotel/rpi_ws281x.git
     $ cp -r rpi_ws281x/* node_modules/rpi-ws281x-native/src/rpi_ws281x
     $ npm build node_modules/rpi-ws281x-native
 
+If that solution doesn't work you can also try:
+    
+    $ git clone https://github.com/jgarff/rpi_ws281x.git
+    $ rm -rf /var/app/node_modules/rpi-ws281x-native/src/rpi_ws281x
+    $ cp -r rpi_ws281x /var/app/node_modules/rpi-ws281x-native/src
+    $ cd /var/app/node_modules/rpi-ws281x-native
+    $ sudo node-gyp rebuild
+    
 ### I'm still having troubles with the LED!
 If you have additional difficulties not covered in this guide, please refer to [Adafruit's NeoPixel on Raspbeery Pi guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/overview) to troubleshoot.
 
