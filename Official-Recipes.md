@@ -37,12 +37,12 @@ This recipe demonstrates how to use the [Language Translator](https://cloud.ibm.
 >:exclamation: As of June 2023, IBM no longer supports Language Translator and only existing customers will be able to access the product. We are looking into how any changes effect the recipe and hope to have a fix soon.
 
 ## Community Recipes
-Check out the [TJBot Community Recipes](#community-recipes) created by members of our community.
+Check out the [TJBot Community Recipes](https://github.com/ibmtjbot/tjbot/wiki/Community-Recipes) created by members of our community.
 
 ## Contributing Your Own Recipes
 TJBot is an open source project designed to make it fun and easy to interact with Artificial Intelligence.
 
-If you would like your own recipe included in our [community recipes](#community-recipes) list, please [open an issue](https://github.com/ibmtjbot/tjbot/issues) and provide a link to your repository and a demo video.
+If you would like your own recipe included in our [community recipes](https://github.com/ibmtjbot/tjbot/wiki/Community-Recipes) list, please [open an issue](https://github.com/ibmtjbot/tjbot/issues) and provide a link to your repository and a demo video.
 
 For guidelines on contributing to the TJBot project, please refer to the [contribution guide](https://github.com/ibmtjbot/tjbot/blob/main/CONTRIBUTING.md).
 
