@@ -12,7 +12,7 @@ This receipe lets you control the [8mm NeoPixel RGB led](https://www.adafruit.co
 ### [Sentiment Analysis](https://github.com/ibmtjbot/tjbot/tree/main/recipes/sentiment_analysis)
 >:laughing: :sob: :rage: Make TJBot respond to emotions
 
-This recipe shines TJBot's [8mm NeoPixel RGB LED](https://www.adafruit.com/products/1734) different colors based on the emotions present in Twitter for a given keyword. It uses [Natural Language Understanding](https://www.ibm.com/products/natural-language-understanding) and the [Twitter API](https://dev.twitter.com/overview/api). View the NLU API documentation [here](https://cloud.ibm.com/apidocs/natural-language-understanding)
+This recipe shines TJBot's [8mm NeoPixel RGB LED](https://www.adafruit.com/products/1734) different colors based on the emotions present in Twitter for a given keyword. It uses [Natural Language Understanding (NLU)](https://www.ibm.com/products/natural-language-understanding) and the [Twitter API](https://dev.twitter.com/overview/api). View the NLU API documentation [here](https://cloud.ibm.com/apidocs/natural-language-understanding)
 >:warning: Twitter no longer offers free API keys, we are working on updating this recipe to use a different data source.
 
 <img src="./images/sentiment.png" width="50%">
