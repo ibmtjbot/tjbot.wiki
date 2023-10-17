@@ -27,9 +27,9 @@ This recipe demonstrates how to use the [Speech to Text](https://www.ibm.com/wat
 ### [Translator](https://github.com/ibmtjbot/tjbot/tree/main/recipes/translator)
 >:brazil: :mexico: :canada: :mexico: 🇺🇸 Learn another language with TJBot!
 
->:exclamation: As of June 2024, IBM no longer supports Language Translator and only existing customers will be able to access the product. We are looking into how any changes effect the recipe and hope to have a fix soon.
-
 This recipe demonstrates how to use the [Language Translator](https://cloud.ibm.com/apidocs/language-translator), [Speech to Text](https://www.ibm.com/products/speech-to-text), and [Text to Speech](https://cloud.ibm.com/apidocs/text-to-speech) services to build a robot translator.
+
+>:exclamation: As of June 2024, IBM no longer supports Language Translator and only existing customers will be able to access the product. We are looking into how any changes effect the recipe and hope to have a fix soon.
 
 ## Community Recipes
 Check out the [community TJBot recipes](./Community-Recpes.md) created by members of our community.
