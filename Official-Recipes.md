@@ -5,36 +5,17 @@ The recipes are designed to be run on a Raspberry Pi. You can either run one of 
 ### [Speech to Text](https://github.com/ibmtjbot/tjbot/tree/main/recipes/speech_to_text)
 >:mega: Use your voice to control TJBot's LED
 
-This receipe lets you control the [8mm NeoPixel RGB led](https://www.adafruit.com/products/1734) using voice commands. It uses the [Speech to Text](https://www.ibm.com/products/speech-to-text) service, you can view the API documentation [here](https://cloud.ibm.com/apidocs/speech-to-text).
+This receipe lets you control TJBot's LED using your voice! It shows how to use the [Speech to Text](https://www.ibm.com/products/speech-to-text) service to convert your voice to text.
 
-[![link to a full video for use voice to control LED](https://img.youtube.com/vi/Wvnh7ie3D6o/0.jpg)](https://www.youtube.com/watch?v=Wvnh7ie3D6o)
+### [Conversation (watsonx Assistant)](https://github.com/ibmtjbot/tjbot/tree/main/recipes/conversation_watsonxassistant)
+> :robot: :microphone: Build a talking robot
 
->:exclamation: As of August 2023, all previous-generation models are now discontinued from the service. New clients must now only use the [next-generation models](https://cloud.ibm.com/docs/speech-to-text?topic=speech-to-text-models-ng). We are looking into how any changes effect the recipe and hope to have a fix soon.
+This recipe lets you converse with TJBot and ask it to perform vairous actions, such as shining its LED or waving its arm. It shows how to use the [Speech to Text](https://www.ibm.com/watson/services/speech-to-text/), [Text to Speech](https://www.ibm.com/products/text-to-speech/), and [watsonx Assistant](https://www.ibm.com/products/watsonx-assistant) services to build a dialogue-based chatbot.
 
-### [Sentiment Analysis](https://github.com/ibmtjbot/tjbot/tree/main/recipes/sentiment_analysis)
->:laughing: :sob: :rage: Make TJBot respond to emotions
+### [Conversation (watsonx.ai)](https://github.com/ibmtjbot/tjbot/tree/main/recipes/conversation_watsonxai)
+> :robot: :microphone: Build a talking robot
 
-This recipe shines TJBot's [8mm NeoPixel RGB LED](https://www.adafruit.com/products/1734) different colors based on the emotions present in Twitter for a given keyword. It uses [Natural Language Understanding (NLU)](https://www.ibm.com/products/natural-language-understanding) and the [Twitter API](https://dev.twitter.com/overview/api). View the NLU API documentation [here](https://cloud.ibm.com/apidocs/natural-language-understanding).
-
->:warning: Twitter no longer offers free API keys, we are working on updating this recipe to use a different data source.
-
->:exclamation: As of June 2023, IBM no longer supports NLU. We are looking into how any changes effect the recipe and hope to have a fix soon.
-
-<img src="./images/sentiment.png" width="50%">
-
-### [Conversation](https://github.com/ibmtjbot/tjbot/tree/main/recipes/conversation)
->:robot: :microphone: Build a talking robot
-
-This recipe demonstrates how to use the [Speech to Text](https://www.ibm.com/watson/services/speech-to-text/), [Text to Speech](https://www.ibm.com/products/text-to-speech/), and [Watson Assistant](https://www.ibm.com/products/watsonx-assistant) services to build a talking chatbot. View the Text to Speech API documentation [here](https://cloud.ibm.com/apidocs/text-to-speech) and the Watson Assistant documentation [here](https://cloud.ibm.com/docs/watson-assistant?topic=watson-assistant-welcome-new-assistant).
-
-<img src="./images/conversation.png" width="50%">
-
-### [Translator](https://github.com/ibmtjbot/tjbot/tree/main/recipes/translator)
->:brazil: :mexico: :canada: :mexico: 🇺🇸 Learn another language with TJBot!
-
-This recipe demonstrates how to use the [Language Translator](https://cloud.ibm.com/apidocs/language-translator), [Speech to Text](https://www.ibm.com/products/speech-to-text), and [Text to Speech](https://cloud.ibm.com/apidocs/text-to-speech) services to build a robot translator.
-
->:exclamation: As of June 2023, IBM no longer supports Language Translator and only existing customers will be able to access the product. We are looking into how any changes effect the recipe and hope to have a fix soon.
+This recipe lets you converse with TJBot using a large language model (LLM). IT shows how to use the [Speech to Text](https://www.ibm.com/watson/services/speech-to-text/), [Text to Speech](https://www.ibm.com/products/text-to-speech/), and [watsonx.ai](https://www.ibm.com/products/watsonx-ai) services to build an LLM-based chatbot.
 
 ## Community Recipes
 Check out the [TJBot Community Recipes](https://github.com/ibmtjbot/tjbot/wiki/Community-Recipes) created by members of our community.

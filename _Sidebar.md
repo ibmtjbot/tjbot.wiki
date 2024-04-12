@@ -4,7 +4,7 @@
 ## Getting Started
 - [[Build TJBot]]
 - [[Bring TJBot to Life]]
-- [[Watson Services]]
+- [[IBM AI Services]]
 
 ## Recipes
 - [[Official Recipes]]

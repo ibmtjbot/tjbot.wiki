@@ -1,15 +1,15 @@
-# Featured Designs
-Featured designs are fabulous modifications to the look or size of TJBot, created by members of the TJBot community. If you designed accessories for TJBot or modified the look of your bot and would like to share it with the community, please open an issue with a link to your design files.
+# Community Designs
+Community designs are fabulous modifications to the look of TJBot, created by members of the TJBot community. If you designed accessories for TJBot or modified the look of your bot and would like to share it with the community, please [open an issue](../../issues) with a link to your design files.
 
 ### [TJOrnament](https://github.ibm.com/Jason-Scot/mini-tj/blob/master/TJ-Ornament.stl) by [Jason Scott](https://github.ibm.com/Jason-Scot)
 You can 3D print this mini (~5cm) TJbot ornament/toy standing upright and without any supports.
 
 [![TJOrnament](http://i.imgur.com/sSOKGCn.png?1)](https://github.ibm.com/Jason-Scot/mini-tj/blob/master/TJ-Ornament.stl)
 
-# Featured Recipes
-Featured recipes are exciting recipes created by members of the #TJBot community.
+# Community Recipes
+Community recipes are exciting recipes created by members of the #TJBot community.
 
-If you would like your own recipe included in our featured recipe list, please open an issue with a link to your repository and a demo video.
+If you would like your own recipe included in this list, please [open an issue](../../issues) with a link to your repository and a demo video.
 
 ## Swift Playground
 
