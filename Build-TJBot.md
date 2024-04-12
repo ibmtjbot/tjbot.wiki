@@ -23,7 +23,7 @@ There are a number of components you can add to TJBot to bring him to life. Not 
 - [Servo Motor](https://www.amazon.com/Diitao-Geared-Helicopter-Airplane-Controls/dp/B0B885YW36). Note that the red (middle) wire is 5v, the brown wire is ground, and the orange wire is data.
 
 ### Optional Hardware
-- [Raspberry Pi Camera](https://www.amazon.com/dp/B01ER2SKFS/) (optional). Either the 5MP or 8MP camera will work.
+- [Raspberry Pi Camera](https://www.amazon.com/dp/B01ER2SKFS/). Either the 5MP or 8MP camera will work.
 
 ## Assembly
 Once you have obtained your TJBot card board cutout, please refer to the following assembly instructions to put it all together.
