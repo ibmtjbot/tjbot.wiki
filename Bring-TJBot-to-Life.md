@@ -15,4 +15,5 @@ Before running any recipes, you will need to obtain credentials for the Watson s
 ## 3. Run Test Scipts
 Test that your TJBot's hardware is working properly \[[instructions](https://github.com/ibmtjbot/tjbot/tree/main/tests)\]
 
-## 4. Now it's time to play! See our official [recipes](https://github.com/ibmtjbot/tjbot/blob/main/recipes)
+## 4. Now it's time to play!
+See our official [recipes](https://github.com/ibmtjbot/tjbot/blob/main/recipes)
