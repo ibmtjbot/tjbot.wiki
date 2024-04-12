@@ -1,15 +1,13 @@
 ## 3D Print and Laser Cut
-You can make your own TJBot 3D print or laser cut by downloading the design files and printing them yourself. You can also purchase a 3D print or laser cut cardboard from a third party.
+You can make your own TJBot 3D print or laser cut by downloading the design files and print the parts yourself. If you don't have a 3D printer or laser cutter check with your local library.
 
 **3D Print**
 - Download the [TJBot 3D design file](images/TJBot3DPrintFiles.zip)
-- Purchase from third party like [Shapeways](https://www.shapeways.com/upload-3d-print-files-models)
 
 **Laser Cut**
 - Download the [TJBot laser cut design file](images/TJBotLaserCutLines.zip)
-- Purchase a laser cut carboard print from a third party like [Texas Laser Creations](http://texlaser.com).
 
-> 💡 The current designs are only for the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
+> 💡 The cut design is only for the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
 
 ## Electronics
 There are a number of components you can add to TJBot to bring him to life. Not all of these are required for all recipes.
