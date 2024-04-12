@@ -21,7 +21,9 @@ There are a number of components you can add to TJBot to bring him to life. Not 
 - Mini Speaker. We recommend any small speaker with the ability to connect to a 3.5mm audio jack. You can also use a [Mini Bluetooth Speaker](https://www.amazon.com/LEICEX-Bluetooth-Portable-Wireless-Speakers/dp/B0BPNYY61M), with dimensions <= 1 and 3/4 inch cube to fit in the TJBot. 
 > 💡 For the best audio experience, we recommend using a [USB Audio Adapter](https://www.adafruit.com/product/1475) to avoid audio interference with the LED and to avoid difficulties in making Bluetooth speakers work reliably.
 - [Servo Motor](https://www.amazon.com/Diitao-Geared-Helicopter-Airplane-Controls/dp/B0B885YW36). Note that the red (middle) wire is 5v, the brown wire is ground, and the orange wire is data.
-- [Raspberry Pi Camera](https://www.amazon.com/dp/B01ER2SKFS/). Either the 5MP or 8MP camera will work.
+
+### Optional Hardware
+- [Raspberry Pi Camera (optional)](https://www.amazon.com/dp/B01ER2SKFS/). Either the 5MP or 8MP camera will work.
 
 ## Assembly
 Once you have obtained your TJBot card board cutout, please refer to the following assembly instructions to put it all together.
