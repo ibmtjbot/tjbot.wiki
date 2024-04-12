@@ -5,7 +5,7 @@ You can make your own TJBot 3D print or laser cut by downloading the design file
 - Download the [TJBot 3D design file](images/TJBot3DPrintFiles.zip)
 
 **Laser Cut**
-- Download the [TJBot laser cut design file](images/TJBotLaserCutLines.zip)
+- Download the [TJBot laser cut design file](images/TJBotLasercutLines.zip)
 
 > 💡 The cut design is only for the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
 
