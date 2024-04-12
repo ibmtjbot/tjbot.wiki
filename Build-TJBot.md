@@ -7,12 +7,12 @@ You can make your own TJBot 3D print or laser cut by downloading the design file
 **Laser Cut**
 - Download the [TJBot laser cut design file](images/TJBotLasercutLines.zip)
 
-> 💡 The cut design is only for the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
+> 💡 The laser cut design only supports the Raspberry Pi 3 models. We are in the process of updating the design files to be compatible with the newer Raspberry Pis, check back soon!
 
 ## Electronics
 There are a number of components you can add to TJBot to bring him to life. Not all of these are required for all recipes.
 
-> 💡 TJBot only works with Raspberry Pi and is optimized for the Raspberry Pi 3 models. We are work hard on optimizing TJBot for the newer Raspberry Pi models, check back soon!
+> 💡 TJBot only works with Raspberry Pi 3 models and above
 
 - [Raspberry Pi 3 + SD card preloaded with NOOBS](https://www.amazon.com/Vilros-Raspberry-Complete-Starter-Clear/dp/B01CUMNIV8/). **This is a required component to make TJBot work!** 🤖
 - LED. We recommend the [NeoPixel RGB LED (8mm)](https://www.adafruit.com/product/1734), although TJBot supports Common Anode LEDs as well. Note that if you are not using a NeoPixel LED, you may also need to add resistors between it and the Raspberry Pi. Neopixel LEDs do not require resistors.
