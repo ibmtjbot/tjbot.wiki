@@ -15,7 +15,7 @@ This recipe lets you converse with TJBot and ask it to perform vairous actions, 
 ### [Conversation (watsonx.ai)](https://github.com/ibmtjbot/tjbot/tree/main/recipes/conversation_watsonxai)
 > :robot: :microphone: Build a talking robot with watsonx.ai and Llama 3 🦙
 
-This recipe lets you converse with TJBot using a large language model (LLM) named Llama 3. IT shows how to use the [Speech to Text](https://www.ibm.com/watson/services/speech-to-text/), [Text to Speech](https://www.ibm.com/products/text-to-speech/), and [watsonx.ai](https://www.ibm.com/products/watsonx-ai) services to build an LLM-based chatbot.
+This recipe lets you converse with TJBot using a large language model (LLM) named Llama 3. It shows how to use the [Speech to Text](https://www.ibm.com/watson/services/speech-to-text/), [Text to Speech](https://www.ibm.com/products/text-to-speech/), and [watsonx.ai](https://www.ibm.com/products/watsonx-ai) services to build an LLM-based chatbot.
 
 ## Community Recipes
 Check out the [TJBot Community Recipes](https://github.com/ibmtjbot/tjbot/wiki/Community-Recipes) created by members of our community.
