@@ -44,9 +44,9 @@ After TJBot finishes rebooting, confirm no "snd" modules are running.
 ## LED doesn't work on Raspberry Pi 4
 There is a known issue in the `rpi-ws281x-native` library on Raspberry Pi 4 that prevents the LED from shining and you may see the following error:
 
-error initializing - 3 Hardware revision is not supported
-Verbose: shining my LED to RGB color 0xFF0000
-Segmentation Fault
+    error initializing - 3 Hardware revision is not supported
+    Verbose: shining my LED to RGB color 0xFF0000
+    Segmentation Fault
 
 There is a software workaround which involves checking out code from a special branch. As of this writing, this branch has not been merged into the main `rpi-ws281x-native` library. Within the `tjbot/recipes/speech_to_text` directory, run the following commands:
 
