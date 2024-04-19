@@ -1,15 +1,14 @@
-
-## Bootstrap TJBot
+# Bootstrap TJBot
 The first step to bringing TJBot to life is to install its software dependencies. We've created a bootstrap script that automates this process.
 
 > 🚀 [Follow these instructions](https://github.com/ibmtjbot/tjbot/tree/main/bootstrap) to run the bootstrap script.
 
-## Run Hardware Tests
+# Run Hardware Tests
 Test that your TJBot's hardware is working properly.
 
 > 🚀 [Follow these instructions](https://github.com/ibmtjbot/tjbot/tree/main/tests) to run the hardware tests.
 
-## Create IBM AI Services
+# Create IBM AI Services
 In order to run TJBot's recipes, you'll need to create instances of various IBM AI services and obtain credentials for them (known as API keys). You can obtain these credentials as follows:
 
 1. [Sign up for a free IBM Cloud account](https://cloud.ibm.com) if you do not have one already.
@@ -24,5 +23,5 @@ In order to run TJBot's recipes, you'll need to create instances of various IBM 
 
 5. Copy the `ibm-credentials.env` file to the folders of the recipes you wish to use.
 
-## Play!
+# Play!
 Take a look at our [official recipes](https://github.com/ibmtjbot/tjbot/blob/main/recipes) to bring TJBot to life!

@@ -1,2 +1,1 @@
-# Testing your TJBot's hardware
 TJBot has a number of hardware components and it can be difficult to figure out if you've hooked them up correctly. We provide a set of tests to help you test out all of your hardware. These tests are contained in the `tests/` directory of the `tjbot` folder. You can run these tests with `npm run-script <name of test>`. Take a look at the [hardware test instructions](https://github.com/ibmtjbot/tjbot/blob/main/tests/README.md) for more detail on how to set up and run the tests.
