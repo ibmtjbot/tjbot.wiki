@@ -66,10 +66,78 @@ If that solution doesn't work you can also try:
 ## I'm still having troubles with the LED!
 If you have additional difficulties not covered in this guide, please refer to [Adafruit's NeoPixel on Raspbeery Pi guide](https://learn.adafruit.com/neopixels-on-raspberry-pi/overview) to troubleshoot.
 
-# Speaker issues
+# Audio issues
 
 ## My Bluetooth speaker doesn't play audio
 Many people have reported numerous issues regarding Bluetooth speakers and TJBot. We **do not** recomend using a Bluetooth speaker with TJBot, as we have never reliably been able to make it work. In some instances, audio works over Bluetooth but when TJBot speaks, the speech is clipped (e.g. the first word is dropped) or garbled. In other instances, audio fails to work at all over Bluetooth, even when it works outside of TJBot (e.g. with ALSA's `aplay` command). Therefore, we recommend using a [USB audio adapter](https://www.adafruit.com/product/1475) and connecting a speaker to its 3.5mm audio jack.
+
+## TJBot isn't listening to what I'm saying ~or~ TJbot isn't speaking!
+TJBot uses the ALSA sound system for it's audio needs -- recording from the microphone and playing sound to a speaker. Under the hood, TJBot uses `arecord` for sound recording and `aplay` for sound playback. In most cases, audio with TJBot should "just work." However, take a look at the following guidance if you do encounter difficulties.
+
+### Using a USB sound card?
+If you are using a USB sound card, you may need to disable the internal 3.5mm audio jack. Disabling the interal audio jack is recommended on Raspberry Pi 3 since it conflicts with the LED from working properly. If you didn't do this step when bootstrapping your TJBot, you can do it manually by running the following command from your `tjbot` directory:
+
+    $ cd bootstrap
+    $ sudo cp tjbot-blacklist-snd.conf /etc/modprobe.d/
+
+Next, reboot your Raspberry Pi.
+
+    $ sudo reboot
+
+If your audio still doesn't work, it may be necessary to explictly specify the recording and playback devices in your `tjbot.toml` file.
+
+#### Look up your speaker device
+You can use the `aplay -l` command to look up your speaker device. Here is an example using a USB soundcard:
+
+    $ aplay -l
+    **** List of PLAYBACK Hardware Devices ****
+    card 0: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
+      Subdevices: 1/1
+      Subdevice #0: subdevice #0
+    card 2: vc4hdmi [vc4-hdmi], device 0: MAI PCM i2s-hifi-0 [MAI PCM i2s-hifi-0]
+      Subdevices: 1/1
+      Subdevice #0: subdevice #0
+
+In this example, our USB soundcard is identified as "USB PnP Sound Device." It is attached to "card 0" as "device 0". In your `tjbot.toml` configuration file, you can explicitly specify this device as:
+
+    [Speak]
+    device = 'plughw:0,0' # corresponds to "card 0, device 0"
+
+> 💡 We recommend using the device identifier of "plughw" over "hw" as "plughw" tells ALSA to perform transparent sample format and sample rate conversions. More details can be found [in this article](https://owntone.github.io/owntone-server/advanced/outputs-alsa/).
+
+#### Look up your microphone device
+You can use the `arecord -l` command to look up your microphone device. Here is an example:
+
+    $ arecord -l
+    **** List of CAPTURE Hardware Devices ****
+    card 0: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
+      Subdevices: 1/1
+      Subdevice #0: subdevice #0
+    card 1: Device_1 [USB PnP Sound Device], device 0: USB Audio [USB Audio]
+      Subdevices: 1/1
+      Subdevice #0: subdevice #0
+
+In this example, the "USB PnP Sound Device" is listed twice. Since we observed that "card 0" is actually being used for playback (see the output of `aplay -l` above), we conclude that "card 1" is the device for our microphone. In your `tjbot.toml` configuration file, you can explicitly specify this device as:
+
+    [Listen]
+    device = 'plughw:1,0' # corresponds to "card 1, device 0"
+
+#### My device identifiers change every time I reboot my Raspberry Pi!
+Device identifiers may change each time you reboot your Raspberry Pi. [These instructions](https://gist.github.com/rnagarajanmca/63badce0fe0e2ad126041c7c139970ea#configure-usb-audio-device-as-default-device) explain how to manually force your USB soundcard to be the default audio device.
+
+We provide a configuration file in `bootstrap/alsa-base.conf` that forces your USB sound card to become the default audio device. Copy this file to `/etc/modprobe.d/` and reboot your Pi.
+
+    $ sudo cp bootstrap/alsa-base.conf /etc/modprobe.d/
+    $ sudo reboot
+
+Each time you reboot your Pi, the device identifiers should now be the same. If not, please [open an issue](../issues) and let us know!
+
+## TJBot's speaker volume is too low
+Since TJBot uses the ALSA sound system for playing back audio, you can run `alsamixer` to control the output volume of your speaker.
+
+    $ alsamixer
+
+Use the up and down arrows to adjust the volume. Press the escape key when you are finished to save the new volume and exit.
 
 # Servo issues
 
