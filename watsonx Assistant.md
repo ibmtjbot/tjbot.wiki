@@ -1,13 +1,13 @@
-To have a conversation with TJBot, after creating the Watsonx Assistant service, you will need to create your first assistant and upload the tjbot-skill-sample.json.
+To have a conversation with TJBot, after [creating the Watsonx Assistant service](./IBM-AI-Services.md), you will need to create your first assistant and upload the [tjbot-skill-sample.json](https://github.com/ibmtjbot/tjbot/recipes/conversation_watsonxassistant).
 
 # Create your Watsonx Assistant
 
-##### 1. Click on Manage on the left hand side.
+##### 1. Click Manage on the left hand side.
 
 - If you are on the Getting started page for your service instance, click the Manage entry in the list of topics. 
 - If you are on the Resource list page, expand the AI / Machine Learning grouping in the Name column, and click the name of your service instance.
 
-##### 2. Click on Launch Watson Assistant.
+##### 2. Click Launch Watson Assistant.
 
 <img alt="Graphical user interface, application Description automatically generated" src="images/WSImages/media/image27.png"/>
 
@@ -15,7 +15,7 @@ To have a conversation with TJBot, after creating the Watsonx Assistant service,
 
 <img alt="Graphical user interface, application, Teams Description automatically generated" src="images/WSImages/media/image29.png"/>
 
-##### 4. Personalize your assistant and click Create when you all steps are complete.
+##### 4. Personalize your assistant and click Create.
 
 <img alt="Graphical user interface, application, Teams Description automatically generated" src="images/WSImages/media/image30.png"/>
 

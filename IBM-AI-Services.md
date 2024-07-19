@@ -16,24 +16,24 @@ Go to cloud.ibm.com/registration to sign up for an account.
 AI services are provisioned through the IBM Cloud Catalog.
 
 
-##### 1. On your IBM Cloud Dashboard click on Catalog in the nav bar.
+##### 1. On your IBM Cloud dashboard navigation bar click on Catalog.
 
 <img alt="Graphical user interface, application Description automatically
 generated" src="images/WSImages/media/image3.png" />
 
-##### 2. Select the service
-##### 3. Read and agree to the terms and conditions of the license agreement
-##### 4. Click create
+##### 2. Select the service.
+##### 3. Read and agree to the terms and conditions of the license agreement.
+##### 4. Click create.
 
 > 🚨 Be sure to select the free Lite plan
 
 # Authenticate to your service instance
 
-##### 1. In the recipe folder copy the 'ibm-credentials.sample.env' and rename it to ibm-credentials.env
-- In visual studio code, copy the ibm-credentials.sample.env file and rename it to 'ibm-credentals.sample.env'
+##### 1. In the recipe folder copy the 'ibm-credentials.sample.env' and rename it to 'ibm-credentials.env'.
+- In visual studio code, copy the 'ibm-credentials.sample.env' file and rename it to 'ibm-credentals.sample.env'.
 <img alt="ibm-credentials.env rename example" src="images/ibm-credentials.env rename example.png">
-- In the CLI, make sure you are in the directory for the recipe you are trying to run, e.g. ~/Desktop/tjbot/conversation_watsonxai and run the following command:
-`$ cp ibm-credentials.sample.env ibm-credentials.env`
+- In the CLI, make sure you are in the directory for the recipe you are trying to run, e.g. '~/Desktop/tjbot/conversation_watsonxai', and run the following command:
+`$ cp ibm-credentials.sample.env ibm-credentials.env`.
 
 
 ##### 2. In IBM Cloud view the manage page for the service instance:
